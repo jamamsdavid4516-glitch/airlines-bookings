@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jamamsdavid4516-glitch.github.io/airlines-bookings/sitemap.xml
+
